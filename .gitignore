@@ -159,3 +159,7 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# SQLite adatbázis (a seed újra elõállítja)
+src/backend/data/*.sqlite
+*.sqlite
