@@ -39,3 +39,41 @@ Validáció: A negatív bemenetekre és nullával való osztásra a rendszer egy
 * **Vue 3 Komponensstruktúra:** Bevezetésre került a `ReceptOsszeallito.vue` és a `NaploNezet.vue`, valamint az Axios alapú API kommunikációs réteg (`api.ts`).
 * **Élő Makrókalkulátor:** Interaktív komponens, amely valós időben kalkulálja a felvett hozzávalók tömege alapján a makrókat, figyelmeztetve a hiányos tápértékű alapanyagokra.
 * **Listázás és Navigáció:** A mentett receptek dinamikus megjelenítése kártyás nézetben az étkezésnapló felületén.
+
+## Telepítés és indítás
+
+A projekt futtatásához Node.js és npm szükséges. A backend és a frontend függőségeit külön-külön kell telepíteni.
+
+### Backend
+
+A repó gyökérkönyvtárából:
+
+```bash
+cd src/backend
+npm install
+npm run seed
+npm run dev
+```
+
+Az adatbázist a `npm run seed` hozza létre és tölti fel a beépített alapanyagokkal. A backend a `http://localhost:3000` címen fut. A seedelést csak egyszer, illetve az adatbázis újrainicializálásakor kell futtatni.
+
+### Frontend
+
+Egy másik terminálban, a repó gyökérkönyvtárából:
+
+```bash
+cd src/frontend
+npm install
+npm run dev
+```
+
+A Vite kiírja a frontend megnyitásához használható helyi címet.
+
+### Tesztek
+
+A backend tesztjei a backend könyvtárából futtathatók:
+
+```bash
+cd src/backend
+npm test
+```
